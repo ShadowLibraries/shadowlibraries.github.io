@@ -883,3 +883,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-28T16:17:06.987856+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,1434,,DDoS-Guard
 2026-11-28T16:18:07.096166+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,543,,DDoS-Guard
 2026-11-28T16:19:08.071376+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,716,,DDoS-Guard
+2026-11-28T16:20:11.299016+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,3043,,DDoS-Guard
+2026-11-28T16:21:09.524247+00:00,Annas-Archive,Annas-Archive.pk,DOWN,502,574,http_error,
+2026-11-28T16:22:10.405544+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,534,,DDoS-Guard
+2026-11-28T16:23:11.318363+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,575,,DDoS-Guard
+2026-11-28T16:24:16.283650+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,4676,,DDoS-Guard
