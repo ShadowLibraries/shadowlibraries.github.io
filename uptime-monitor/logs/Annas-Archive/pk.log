@@ -943,3 +943,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-28T17:18:00.046914+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,2197,,DDoS-Guard
 2026-11-28T17:18:59.368896+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,620,,DDoS-Guard
 2026-11-28T17:20:00.185758+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,601,,DDoS-Guard
+2026-11-28T17:21:01.111593+00:00,Annas-Archive,Annas-Archive.pk,DOWN,502,803,http_error,
+2026-11-28T17:22:01.805808+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,565,,DDoS-Guard
+2026-11-28T17:23:02.721433+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,611,,DDoS-Guard
+2026-11-28T17:24:07.092973+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,4123,,DDoS-Guard
