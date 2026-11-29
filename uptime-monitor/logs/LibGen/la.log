@@ -420,3 +420,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-29T08:27:38.921050+00:00,LibGen,LibGen.la,DOWN,500,483,http_error,
 2026-11-29T08:28:40.205648+00:00,LibGen,LibGen.la,PROTECTED,200,535,,Cloudflare
 2026-11-29T08:29:40.654106+00:00,LibGen,LibGen.la,PROTECTED,200,523,,Cloudflare
+2026-11-29T08:31:01.686663+00:00,LibGen,LibGen.la,DOWN,,,connection_refused,
+2026-11-29T08:31:42.512606+00:00,LibGen,LibGen.la,PROTECTED,200,765,,Cloudflare
+2026-11-29T08:32:43.128943+00:00,LibGen,LibGen.la,PROTECTED,200,565,,Cloudflare
+2026-11-29T08:33:43.719231+00:00,LibGen,LibGen.la,PROTECTED,200,373,,Cloudflare
+2026-11-29T08:34:44.651066+00:00,LibGen,LibGen.la,PROTECTED,200,578,,Cloudflare
