@@ -923,3 +923,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-29T16:57:27.732802+00:00,LibGen,LibGen.li,UP,200,656,,
 2026-11-29T16:58:29.535476+00:00,LibGen,LibGen.li,UP,200,1336,,
 2026-11-29T16:59:29.529793+00:00,LibGen,LibGen.li,UP,200,714,,
+2026-11-29T17:00:29.703777+00:00,LibGen,LibGen.li,UP,200,389,,
+2026-11-29T17:01:34.359896+00:00,LibGen,LibGen.li,DEGRADED,200,3677,latency_high,
+2026-11-29T17:02:32.152675+00:00,LibGen,LibGen.li,UP,200,649,,
+2026-11-29T17:03:33.810149+00:00,LibGen,LibGen.li,UP,200,722,,
