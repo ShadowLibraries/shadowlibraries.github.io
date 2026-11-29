@@ -1249,3 +1249,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-29T22:27:58.718496+00:00,LibGen,LibGen.bz,UP,200,628,,
 2026-11-29T22:28:59.685974+00:00,LibGen,LibGen.bz,UP,200,611,,
 2026-11-29T22:30:00.163242+00:00,LibGen,LibGen.bz,UP,200,629,,
+2026-11-29T22:31:20.195815+00:00,LibGen,LibGen.bz,DOWN,,,connection_refused,
+2026-11-29T22:32:01.005716+00:00,LibGen,LibGen.bz,UP,200,642,,
+2026-11-29T22:33:03.317985+00:00,LibGen,LibGen.bz,UP,200,1576,,
+2026-11-29T22:34:22.910562+00:00,LibGen,LibGen.bz,DOWN,,,connection_refused,
