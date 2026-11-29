@@ -1445,3 +1445,9 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-29T01:46:38.527691+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,2142,,DDoS-Guard
 2026-11-29T01:47:56.468547+00:00,AcademicPapers,AcademicPapers.st,TIMEOUT,,,timeout,
 2026-11-29T01:48:37.772818+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,378,,DDoS-Guard
+2026-11-29T01:49:59.601964+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,,,,connection-blocked
+2026-11-29T01:50:41.535720+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,3129,,DDoS-Guard
+2026-11-29T01:51:59.416395+00:00,AcademicPapers,AcademicPapers.st,TIMEOUT,,,timeout,
+2026-11-29T01:52:46.271812+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,5941,,DDoS-Guard
+2026-11-29T01:54:05.580616+00:00,AcademicPapers,AcademicPapers.st,TIMEOUT,,,timeout,
+2026-11-29T01:54:43.370346+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,1053,,DDoS-Guard
