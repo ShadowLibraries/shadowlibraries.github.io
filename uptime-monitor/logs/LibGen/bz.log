@@ -1620,3 +1620,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-29T04:42:48.417820+00:00,LibGen,LibGen.bz,UP,200,644,,
 2026-11-29T04:43:48.919755+00:00,LibGen,LibGen.bz,UP,200,764,,
 2026-11-29T04:44:49.267308+00:00,LibGen,LibGen.bz,UP,200,579,,
+2026-11-29T04:45:49.243020+00:00,LibGen,LibGen.bz,DOWN,500,703,http_error,
+2026-11-29T04:46:49.759480+00:00,LibGen,LibGen.bz,UP,200,663,,
+2026-11-29T04:47:50.891856+00:00,LibGen,LibGen.bz,UP,200,636,,
+2026-11-29T04:48:50.364743+00:00,LibGen,LibGen.bz,UP,200,659,,
