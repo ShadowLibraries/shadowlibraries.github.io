@@ -2412,3 +2412,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-01T17:57:03.821391+00:00,Others,Others.org,UP,200,434,,
 2026-12-01T17:58:04.111553+00:00,Others,Others.org,UP,200,436,,
 2026-12-01T17:59:04.433123+00:00,Others,Others.org,UP,200,544,,
+2026-12-01T18:00:08.117002+00:00,Others,Others.org,DEGRADED,200,3594,latency_high,
+2026-12-01T18:01:05.521501+00:00,Others,Others.org,UP,200,656,,
+2026-12-01T18:02:05.519459+00:00,Others,Others.org,UP,200,534,,
+2026-12-01T18:03:05.747828+00:00,Others,Others.org,UP,200,516,,
+2026-12-01T18:04:05.899101+00:00,Others,Others.org,UP,200,504,,
