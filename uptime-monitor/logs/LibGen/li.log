@@ -1332,3 +1332,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-11-30T23:52:27.743708+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-11-30T23:53:28.758950+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-11-30T23:54:29.592607+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-11-30T23:55:29.671645+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-11-30T23:56:09.919246+00:00,LibGen,LibGen.li,DOWN,500,613,http_error,
+2026-11-30T23:57:10.821417+00:00,LibGen,LibGen.li,UP,200,567,,
+2026-11-30T23:58:10.847973+00:00,LibGen,LibGen.li,UP,200,582,,
+2026-11-30T23:59:11.360105+00:00,LibGen,LibGen.li,UP,200,864,,
