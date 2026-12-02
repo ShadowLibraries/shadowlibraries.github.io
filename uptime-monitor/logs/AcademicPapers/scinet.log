@@ -2840,3 +2840,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-02T01:07:51.413742+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,487,,DDoS-Guard
 2026-12-02T01:08:51.719604+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,503,,DDoS-Guard
 2026-12-02T01:09:52.079408+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,518,,DDoS-Guard
+2026-12-02T01:10:52.711629+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,443,,DDoS-Guard
+2026-12-02T01:11:53.103803+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,520,,DDoS-Guard
+2026-12-02T01:12:53.308924+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,398,,DDoS-Guard
+2026-12-02T01:13:53.309665+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,,,connection_refused,
+2026-12-02T01:14:54.358362+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,442,,DDoS-Guard
