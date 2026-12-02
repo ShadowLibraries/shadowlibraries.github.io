@@ -639,3 +639,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-02T11:47:36.460971+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,3216,,DDoS-Guard
 2026-12-02T11:48:34.632751+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,587,,DDoS-Guard
 2026-12-02T11:49:35.334222+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,539,,DDoS-Guard
+2026-12-02T11:50:35.846612+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,620,,DDoS-Guard
+2026-12-02T11:51:36.016206+00:00,Annas-Archive,Annas-Archive.gl,DOWN,,,connection_refused,
+2026-12-02T11:52:37.437039+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,546,,DDoS-Guard
+2026-12-02T11:53:38.376493+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,669,,DDoS-Guard

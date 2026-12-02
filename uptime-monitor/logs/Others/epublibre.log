@@ -639,3 +639,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-02T11:47:34.431154+00:00,Others,Others.epublibre,UP,200,540,,
 2026-12-02T11:48:35.233078+00:00,Others,Others.epublibre,UP,200,542,,
 2026-12-02T11:49:36.031215+00:00,Others,Others.epublibre,UP,200,541,,
+2026-12-02T11:50:36.420396+00:00,Others,Others.epublibre,UP,200,549,,
+2026-12-02T11:51:49.851653+00:00,Others,Others.epublibre,DEGRADED,200,13185,latency_high,
+2026-12-02T11:52:37.609355+00:00,Others,Others.epublibre,UP,200,137,,
+2026-12-02T11:53:39.163729+00:00,Others,Others.epublibre,UP,200,589,,
