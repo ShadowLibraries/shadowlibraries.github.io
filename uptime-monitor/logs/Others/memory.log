@@ -1130,3 +1130,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-03T20:02:45.962354+00:00,Others,Others.memory,UP,200,91,,
 2026-12-03T20:03:47.130137+00:00,Others,Others.memory,UP,200,93,,
 2026-12-03T20:04:46.917890+00:00,Others,Others.memory,UP,200,94,,
+2026-12-03T20:06:06.797886+00:00,Others,Others.memory,TIMEOUT,,,timeout,
+2026-12-03T20:07:08.242696+00:00,Others,Others.memory,TIMEOUT,,,timeout,
+2026-12-03T20:08:08.075608+00:00,Others,Others.memory,TIMEOUT,,,timeout,
+2026-12-03T20:09:08.050603+00:00,Others,Others.memory,TIMEOUT,,,timeout,
