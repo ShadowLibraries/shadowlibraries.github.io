@@ -720,3 +720,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-03T13:07:29.011639+00:00,LibGen,LibGen.vg,UP,200,712,,
 2026-12-03T13:08:29.663935+00:00,LibGen,LibGen.vg,DOWN,500,1276,http_error,
 2026-12-03T13:09:30.604934+00:00,LibGen,LibGen.vg,DOWN,500,1311,http_error,
+2026-12-03T13:10:32.482650+00:00,LibGen,LibGen.vg,UP,200,1329,,
+2026-12-03T13:11:32.375746+00:00,LibGen,LibGen.vg,DOWN,500,1240,http_error,
+2026-12-03T13:12:34.245053+00:00,LibGen,LibGen.vg,UP,200,1266,,
+2026-12-03T13:13:34.594735+00:00,LibGen,LibGen.vg,UP,200,1302,,
