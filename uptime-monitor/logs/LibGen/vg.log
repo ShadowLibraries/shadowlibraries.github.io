@@ -443,3 +443,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-03T08:26:58.890229+00:00,LibGen,LibGen.vg,TIMEOUT,,,timeout,
 2026-12-03T08:27:59.695628+00:00,LibGen,LibGen.vg,TIMEOUT,,,timeout,
 2026-12-03T08:28:43.067903+00:00,LibGen,LibGen.vg,UP,200,1289,,
+2026-12-03T08:29:42.373089+00:00,LibGen,LibGen.vg,UP,200,1246,,
+2026-12-03T08:30:42.646902+00:00,LibGen,LibGen.vg,UP,200,724,,
+2026-12-03T08:31:44.026594+00:00,LibGen,LibGen.vg,UP,200,1299,,
+2026-12-03T08:32:45.340711+00:00,LibGen,LibGen.vg,UP,200,1254,,
+2026-12-03T08:33:48.194596+00:00,LibGen,LibGen.vg,DEGRADED,200,3173,latency_high,
