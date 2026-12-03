@@ -828,3 +828,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-03T14:57:00.675984+00:00,LibGen,LibGen.bz,UP,200,1018,,
 2026-12-03T14:58:01.475411+00:00,LibGen,LibGen.bz,UP,200,590,,
 2026-12-03T14:59:02.459806+00:00,LibGen,LibGen.bz,UP,200,649,,
+2026-12-03T15:00:03.089882+00:00,LibGen,LibGen.bz,UP,200,735,,
+2026-12-03T15:01:03.885810+00:00,LibGen,LibGen.bz,UP,200,659,,
+2026-12-03T15:02:08.928045+00:00,LibGen,LibGen.bz,DOWN,502,4866,http_error,
+2026-12-03T15:03:25.410683+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
+2026-12-03T15:04:26.347712+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
