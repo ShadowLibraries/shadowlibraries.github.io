@@ -1410,3 +1410,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-03T00:47:59.399129+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,701,,DDoS-Guard
 2026-12-03T00:48:59.200121+00:00,Annas-Archive,Annas-Archive.gl,DOWN,502,572,http_error,
 2026-12-03T00:49:59.818652+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,618,,DDoS-Guard
+2026-12-03T00:50:59.811174+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,590,,DDoS-Guard
+2026-12-03T00:52:03.268112+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,3967,,DDoS-Guard
+2026-12-03T00:53:00.017347+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,568,,DDoS-Guard
+2026-12-03T00:54:02.117695+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,2248,,DDoS-Guard
