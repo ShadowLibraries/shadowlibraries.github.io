@@ -2070,3 +2070,9 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-04T11:46:57.346713+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,2518,,DDoS-Guard
 2026-12-04T11:47:55.900549+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,806,,DDoS-Guard
 2026-12-04T11:48:55.892334+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,622,,DDoS-Guard
+2026-12-04T11:49:55.864296+00:00,Annas-Archive,Annas-Archive.gl,DOWN,502,522,http_error,
+2026-12-04T11:50:56.622093+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,638,,DDoS-Guard
+2026-12-04T11:51:59.712740+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,3528,,DDoS-Guard
+2026-12-04T11:52:56.994652+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,582,,DDoS-Guard
+2026-12-04T11:53:56.971010+00:00,Annas-Archive,Annas-Archive.gl,DOWN,,,connection_refused,
+2026-12-04T11:54:58.209829+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,543,,DDoS-Guard
