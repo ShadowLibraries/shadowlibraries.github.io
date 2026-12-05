@@ -449,3 +449,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-05T08:57:58.812697+00:00,Others,Others.epublibre,UP,200,576,,
 2026-12-05T08:58:59.468405+00:00,Others,Others.epublibre,UP,200,586,,
 2026-12-05T08:59:59.888698+00:00,Others,Others.epublibre,UP,200,132,,
+2026-12-05T09:01:01.726992+00:00,Others,Others.epublibre,UP,200,587,,
+2026-12-05T09:02:02.504289+00:00,Others,Others.epublibre,UP,200,608,,
+2026-12-05T09:03:02.230870+00:00,Others,Others.epublibre,UP,200,640,,
+2026-12-05T09:04:07.205592+00:00,Others,Others.epublibre,DEGRADED,200,4822,latency_high,
