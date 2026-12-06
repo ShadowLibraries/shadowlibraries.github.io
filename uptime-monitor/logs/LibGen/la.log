@@ -380,3 +380,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-06T07:47:40.010364+00:00,LibGen,LibGen.la,PROTECTED,200,477,,Cloudflare
 2026-12-06T07:48:40.580008+00:00,LibGen,LibGen.la,DOWN,500,246,http_error,
 2026-12-06T07:49:41.468047+00:00,LibGen,LibGen.la,PROTECTED,200,277,,Cloudflare
+2026-12-06T07:50:42.755042+00:00,LibGen,LibGen.la,PROTECTED,200,360,,Cloudflare
+2026-12-06T07:51:43.653707+00:00,LibGen,LibGen.la,PROTECTED,200,257,,Cloudflare
+2026-12-06T07:52:44.134044+00:00,LibGen,LibGen.la,DOWN,500,379,http_error,
+2026-12-06T07:53:44.936567+00:00,LibGen,LibGen.la,PROTECTED,200,274,,Cloudflare
+2026-12-06T07:54:45.782596+00:00,LibGen,LibGen.la,PROTECTED,200,292,,Cloudflare
