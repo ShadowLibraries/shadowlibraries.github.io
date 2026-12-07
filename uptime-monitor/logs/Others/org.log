@@ -509,3 +509,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-07T09:57:00.444688+00:00,Others,Others.org,UP,200,442,,
 2026-12-07T09:58:00.981760+00:00,Others,Others.org,UP,200,527,,
 2026-12-07T09:59:01.666575+00:00,Others,Others.org,UP,200,451,,
+2026-12-07T10:00:05.194403+00:00,Others,Others.org,DEGRADED,200,3526,latency_high,
+2026-12-07T10:01:03.221615+00:00,Others,Others.org,UP,200,616,,
+2026-12-07T10:02:03.545370+00:00,Others,Others.org,UP,200,478,,
+2026-12-07T10:03:04.163642+00:00,Others,Others.org,UP,200,431,,
+2026-12-07T10:04:04.926389+00:00,Others,Others.org,UP,200,463,,
