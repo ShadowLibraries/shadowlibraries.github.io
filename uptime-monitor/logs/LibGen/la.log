@@ -1249,3 +1249,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-09T22:22:47.891475+00:00,LibGen,LibGen.la,PROTECTED,200,488,,Cloudflare
 2026-12-09T22:23:49.106478+00:00,LibGen,LibGen.la,PROTECTED,200,593,,Cloudflare
 2026-12-09T22:24:49.194891+00:00,LibGen,LibGen.la,PROTECTED,200,266,,Cloudflare
+2026-12-09T22:25:50.949204+00:00,LibGen,LibGen.la,PROTECTED,200,1284,,Cloudflare
+2026-12-09T22:26:50.537958+00:00,LibGen,LibGen.la,DOWN,,,connection_refused,
+2026-12-09T22:27:53.892251+00:00,LibGen,LibGen.la,PROTECTED,200,2420,,Cloudflare
+2026-12-09T22:28:52.479662+00:00,LibGen,LibGen.la,PROTECTED,200,303,,Cloudflare
