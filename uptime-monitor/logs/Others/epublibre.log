@@ -803,3 +803,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-11T14:57:05.377936+00:00,Others,Others.epublibre,UP,200,575,,
 2026-12-11T14:58:05.358996+00:00,Others,Others.epublibre,UP,200,134,,
 2026-12-11T14:59:06.781126+00:00,Others,Others.epublibre,UP,200,596,,
+2026-12-11T15:00:07.323682+00:00,Others,Others.epublibre,UP,200,553,,
+2026-12-11T15:01:07.870386+00:00,Others,Others.epublibre,UP,200,556,,
+2026-12-11T15:02:08.936425+00:00,Others,Others.epublibre,UP,200,573,,
+2026-12-11T15:03:15.008037+00:00,Others,Others.epublibre,DEGRADED,200,6224,latency_high,
+2026-12-11T15:04:10.077977+00:00,Others,Others.epublibre,UP,200,711,,
