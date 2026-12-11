@@ -610,3 +610,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-11T11:42:16.060939+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,20679,,DDoS-Guard
 2026-12-11T11:42:58.450367+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,1750,,DDoS-Guard
 2026-12-11T11:43:56.927602+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,292,,DDoS-Guard
+2026-12-11T11:44:59.878687+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,2377,,DDoS-Guard
+2026-12-11T11:46:01.414235+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,3421,,DDoS-Guard
+2026-12-11T11:47:18.471028+00:00,AcademicPapers,AcademicPapers.scinet,TIMEOUT,,,timeout,
+2026-12-11T11:48:06.122090+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,,,connection_refused,
+2026-12-11T11:49:20.473712+00:00,AcademicPapers,AcademicPapers.scinet,TIMEOUT,,,timeout,
