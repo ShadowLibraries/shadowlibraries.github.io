@@ -678,3 +678,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-13T06:42:44.514462+00:00,LibGen,LibGen.bz,UP,200,531,,
 2026-12-13T06:43:45.129859+00:00,LibGen,LibGen.bz,UP,200,513,,
 2026-12-13T06:44:45.771851+00:00,LibGen,LibGen.bz,UP,200,542,,
+2026-12-13T06:45:46.408476+00:00,LibGen,LibGen.bz,UP,200,566,,
+2026-12-13T06:46:54.172786+00:00,LibGen,LibGen.bz,DEGRADED,200,7696,latency_high,
+2026-12-13T06:47:47.684895+00:00,LibGen,LibGen.bz,UP,200,531,,
+2026-12-13T06:48:48.466009+00:00,LibGen,LibGen.bz,UP,200,661,,
+2026-12-13T06:49:49.008177+00:00,LibGen,LibGen.bz,UP,200,566,,
