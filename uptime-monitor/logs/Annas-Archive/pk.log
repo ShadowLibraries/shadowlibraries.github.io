@@ -1350,3 +1350,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-13T18:02:35.146972+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,726,,DDoS-Guard
 2026-12-13T18:03:35.881689+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,667,,DDoS-Guard
 2026-12-13T18:04:36.793922+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,724,,DDoS-Guard
+2026-12-13T18:05:36.789642+00:00,Annas-Archive,Annas-Archive.pk,DOWN,,,connection_refused,
+2026-12-13T18:06:39.150534+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,1492,,DDoS-Guard
+2026-12-13T18:07:39.268337+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,924,,DDoS-Guard
+2026-12-13T18:08:40.677881+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,1475,,DDoS-Guard
+2026-12-13T18:09:40.723114+00:00,Annas-Archive,Annas-Archive.pk,PROTECTED,200,719,,DDoS-Guard
