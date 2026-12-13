@@ -930,3 +930,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-13T10:57:33.695014+00:00,Annas-Archive,Annas-Archive.gd,PROTECTED,200,1610,,DDoS-Guard
 2026-12-13T10:58:34.312599+00:00,Annas-Archive,Annas-Archive.gd,PROTECTED,200,3187,,DDoS-Guard
 2026-12-13T10:59:29.795717+00:00,Annas-Archive,Annas-Archive.gd,PROTECTED,200,736,,DDoS-Guard
+2026-12-13T11:00:30.565171+00:00,Annas-Archive,Annas-Archive.gd,PROTECTED,200,724,,DDoS-Guard
+2026-12-13T11:01:50.434582+00:00,Annas-Archive,Annas-Archive.gd,TIMEOUT,,,timeout,
+2026-12-13T11:02:33.359565+00:00,Annas-Archive,Annas-Archive.gd,PROTECTED,200,2209,,DDoS-Guard
+2026-12-13T11:03:33.058520+00:00,Annas-Archive,Annas-Archive.gd,PROTECTED,200,1175,,DDoS-Guard
