@@ -767,3 +767,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-13T08:12:41.445544+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,502,377,http_error,
 2026-12-13T08:13:42.100527+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,502,291,http_error,
 2026-12-13T08:14:42.797091+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,502,337,http_error,
+2026-12-13T08:15:44.010110+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,502,779,http_error,
+2026-12-13T08:16:44.179751+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,502,379,http_error,
+2026-12-13T08:17:45.191082+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,718,,DDoS-Guard
+2026-12-13T08:18:45.535490+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,380,,DDoS-Guard
