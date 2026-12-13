@@ -648,3 +648,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-13T06:12:25.238663+00:00,LibGen,LibGen.li,UP,200,652,,
 2026-12-13T06:13:27.582711+00:00,LibGen,LibGen.li,UP,200,2358,,
 2026-12-13T06:14:26.700629+00:00,LibGen,LibGen.li,UP,200,680,,
+2026-12-13T06:15:26.745587+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
+2026-12-13T06:16:27.900037+00:00,LibGen,LibGen.li,UP,200,524,,
+2026-12-13T06:17:28.509555+00:00,LibGen,LibGen.li,UP,200,514,,
+2026-12-13T06:18:29.178476+00:00,LibGen,LibGen.li,UP,200,541,,
+2026-12-13T06:19:29.806805+00:00,LibGen,LibGen.li,UP,200,542,,
