@@ -1029,3 +1029,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-14T18:27:29.754434+00:00,LibGen,LibGen.vg,UP,200,1845,,
 2026-12-14T18:28:29.907945+00:00,LibGen,LibGen.vg,UP,200,1277,,
 2026-12-14T18:29:30.596114+00:00,LibGen,LibGen.vg,UP,200,1248,,
+2026-12-14T18:30:34.451027+00:00,LibGen,LibGen.vg,DEGRADED,200,4324,latency_high,
+2026-12-14T18:31:31.561201+00:00,LibGen,LibGen.vg,UP,200,717,,
+2026-12-14T18:32:32.900725+00:00,LibGen,LibGen.vg,UP,200,1343,,
+2026-12-14T18:33:33.564648+00:00,LibGen,LibGen.vg,UP,200,1270,,
