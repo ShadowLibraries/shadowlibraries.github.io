@@ -628,3 +628,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-14T11:42:05.971075+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,811,,DDoS-Guard
 2026-12-14T11:42:57.142670+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,2152,,DDoS-Guard
 2026-12-14T11:43:56.868054+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,1806,,DDoS-Guard
+2026-12-14T11:45:08.812953+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,3110,,DDoS-Guard
+2026-12-14T11:46:44.356796+00:00,Annas-Archive,Annas-Archive.gl,DOWN,,,connection_refused,
+2026-12-14T11:46:59.896753+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,2952,,DDoS-Guard
+2026-12-14T11:47:59.102565+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,892,,DDoS-Guard
+2026-12-14T11:49:20.348330+00:00,Annas-Archive,Annas-Archive.gl,DOWN,,,connection_refused,
