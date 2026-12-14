@@ -762,3 +762,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-14T13:57:20.042667+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,653,,DDoS-Guard
 2026-12-14T13:58:30.563258+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,2334,,DDoS-Guard
 2026-12-14T13:59:21.270855+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,673,,DDoS-Guard
+2026-12-14T14:00:41.057019+00:00,Annas-Archive,Annas-Archive.gl,TIMEOUT,,,timeout,
+2026-12-14T14:01:41.777820+00:00,Annas-Archive,Annas-Archive.gl,TIMEOUT,,,timeout,
+2026-12-14T14:02:29.043970+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,6456,,DDoS-Guard
+2026-12-14T14:03:28.199072+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,4874,,DDoS-Guard
+2026-12-14T14:04:24.738467+00:00,Annas-Archive,Annas-Archive.gl,PROTECTED,200,669,,DDoS-Guard
