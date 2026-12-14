@@ -332,3 +332,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-14T06:42:57.392195+00:00,Annas-Archive,Annas-Archive.gl,DOWN,500,826,http_error,
 2026-12-14T06:44:17.506720+00:00,Annas-Archive,Annas-Archive.gl,TIMEOUT,,,timeout,
 2026-12-14T06:44:58.503761+00:00,Annas-Archive,Annas-Archive.gl,DOWN,502,789,http_error,
+2026-12-14T06:45:59.123248+00:00,Annas-Archive,Annas-Archive.gl,DOWN,502,862,http_error,
+2026-12-14T06:47:19.108730+00:00,Annas-Archive,Annas-Archive.gl,TIMEOUT,,,timeout,
+2026-12-14T06:48:00.283597+00:00,Annas-Archive,Annas-Archive.gl,DOWN,500,858,http_error,
+2026-12-14T06:49:00.650497+00:00,Annas-Archive,Annas-Archive.gl,DOWN,500,677,http_error,
