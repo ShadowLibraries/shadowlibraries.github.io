@@ -317,3 +317,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-14T06:27:48.545454+00:00,Annas-Archive,Annas-Archive.gd,DOWN,502,642,http_error,
 2026-12-14T06:28:49.093891+00:00,Annas-Archive,Annas-Archive.gd,DOWN,502,635,http_error,
 2026-12-14T06:29:49.585103+00:00,Annas-Archive,Annas-Archive.gd,DOWN,502,590,http_error,
+2026-12-14T06:30:49.591506+00:00,Annas-Archive,Annas-Archive.gd,DOWN,,,connection_refused,
+2026-12-14T06:31:51.122719+00:00,Annas-Archive,Annas-Archive.gd,DOWN,502,1035,http_error,
+2026-12-14T06:32:51.184994+00:00,Annas-Archive,Annas-Archive.gd,DOWN,502,563,http_error,
+2026-12-14T06:33:51.819041+00:00,Annas-Archive,Annas-Archive.gd,DOWN,502,660,http_error,
