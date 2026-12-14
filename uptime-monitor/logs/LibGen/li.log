@@ -663,3 +663,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-14T12:17:16.029984+00:00,LibGen,LibGen.li,UP,200,613,,
 2026-12-14T12:18:36.450905+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-14T12:19:37.118546+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-14T12:20:37.847900+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-14T12:21:38.493218+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-14T12:22:39.552202+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-14T12:23:35.878442+00:00,LibGen,LibGen.li,DEGRADED,200,16358,latency_high,
+2026-12-14T12:24:20.915083+00:00,LibGen,LibGen.li,UP,200,648,,
