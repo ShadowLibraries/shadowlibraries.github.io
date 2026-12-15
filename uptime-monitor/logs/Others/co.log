@@ -588,3 +588,9 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-15T11:01:30.716058+00:00,Others,Others.co,PROTECTED,200,231,,Cloudflare
 2026-12-15T11:02:31.219340+00:00,Others,Others.co,PROTECTED,200,241,,Cloudflare
 2026-12-15T11:03:32.014459+00:00,Others,Others.co,PROTECTED,200,230,,Cloudflare
+2026-12-15T11:04:33.864550+00:00,Others,Others.co,PROTECTED,200,1114,,Cloudflare
+2026-12-15T11:05:33.741423+00:00,Others,Others.co,PROTECTED,200,310,,Cloudflare
+2026-12-15T11:06:34.889828+00:00,Others,Others.co,PROTECTED,200,724,,Cloudflare
+2026-12-15T11:07:34.964821+00:00,Others,Others.co,DOWN,,,connection_refused,
+2026-12-15T11:08:35.899217+00:00,Others,Others.co,PROTECTED,200,355,,Cloudflare
+2026-12-15T11:09:36.269235+00:00,Others,Others.co,DOWN,,,connection_refused,
