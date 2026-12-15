@@ -643,3 +643,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-15T11:57:07.479796+00:00,Others,Others.org,UP,200,543,,
 2026-12-15T11:58:08.187167+00:00,Others,Others.org,UP,200,539,,
 2026-12-15T11:59:08.818898+00:00,Others,Others.org,UP,200,545,,
+2026-12-15T12:00:09.882523+00:00,Others,Others.org,UP,200,955,,
+2026-12-15T12:01:10.027666+00:00,Others,Others.org,UP,200,461,,
+2026-12-15T12:02:10.657508+00:00,Others,Others.org,UP,200,441,,
+2026-12-15T12:03:14.846041+00:00,Others,Others.org,DEGRADED,200,3935,latency_high,
+2026-12-15T12:04:12.015954+00:00,Others,Others.org,UP,200,475,,
