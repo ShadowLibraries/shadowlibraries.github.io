@@ -420,3 +420,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-15T08:11:46.712642+00:00,LibGen,LibGen.vg,UP,200,1263,,
 2026-12-15T08:12:46.771031+00:00,LibGen,LibGen.vg,UP,200,700,,
 2026-12-15T08:13:47.979166+00:00,LibGen,LibGen.vg,UP,200,1322,,
+2026-12-15T08:14:48.624988+00:00,LibGen,LibGen.vg,UP,200,1284,,
+2026-12-15T08:15:49.216049+00:00,LibGen,LibGen.vg,UP,200,1271,,
+2026-12-15T08:16:49.792005+00:00,LibGen,LibGen.vg,UP,200,1253,,
+2026-12-15T08:17:50.339569+00:00,LibGen,LibGen.vg,UP,200,1242,,
+2026-12-15T08:18:55.290526+00:00,LibGen,LibGen.vg,DEGRADED,200,5594,latency_high,
