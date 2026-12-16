@@ -1483,3 +1483,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-16T02:07:33.779635+00:00,Others,Others.epubera,DOWN,,,connection_refused,
 2026-12-16T02:08:34.588411+00:00,Others,Others.epubera,PROTECTED,200,154,,Cloudflare
 2026-12-16T02:09:35.164278+00:00,Others,Others.epubera,PROTECTED,200,60,,Cloudflare
+2026-12-16T02:10:36.097754+00:00,Others,Others.epubera,PROTECTED,200,69,,Cloudflare
+2026-12-16T02:11:37.308862+00:00,Others,Others.epubera,PROTECTED,200,245,,Cloudflare
+2026-12-16T02:12:38.462468+00:00,Others,Others.epubera,PROTECTED,200,565,,Cloudflare
+2026-12-16T02:13:58.698816+00:00,Others,Others.epubera,TIMEOUT,,,timeout,
