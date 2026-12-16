@@ -20,7 +20,7 @@
 <header>
     <h1>Others</h1>
     <p class="subtitle">
-        Status: <span class="status-badge UP">UP</span>
+        Status: <span class="status-badge DEGRADED">DEGRADED</span>
     </p>
 </header>
 <div class="card" id="Others.memory">
@@ -63,7 +63,7 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">106ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">389ms</span></div>
                 
                 
                 
@@ -74,8 +74,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/Others/memory.log">
-        
-        <span class="up" data-timestamp="2026-12-16T03:20:00+00:00" data-status="UP" data-http-status="200" data-latency="349" data-failure="" title="2026-12-16T03:20:00+00:00 - UP | HTTP 200 | 349ms"></span>
         
         <span class="up" data-timestamp="2026-12-16T03:25:00+00:00" data-status="UP" data-http-status="200" data-latency="93" data-failure="" title="2026-12-16T03:25:00+00:00 - UP | HTTP 200 | 93ms"></span>
         
@@ -170,6 +168,8 @@
         <span class="up" data-timestamp="2026-12-16T07:10:00+00:00" data-status="UP" data-http-status="200" data-latency="386" data-failure="" title="2026-12-16T07:10:00+00:00 - UP | HTTP 200 | 386ms"></span>
         
         <span class="up" data-timestamp="2026-12-16T07:15:00+00:00" data-status="UP" data-http-status="200" data-latency="106" data-failure="" title="2026-12-16T07:15:00+00:00 - UP | HTTP 200 | 106ms"></span>
+        
+        <span class="up" data-timestamp="2026-12-16T07:20:00+00:00" data-status="UP" data-http-status="200" data-latency="389" data-failure="" title="2026-12-16T07:20:00+00:00 - UP | HTTP 200 | 389ms"></span>
     </div>
 
     
@@ -185,8 +185,8 @@
             <div class="log-links">
                 <button class="log-link" data-domain-id="Others.co" data-log-path="logs/Others/co.log" data-domain-url="ww3.lectulandia.co" data-archive-links='[{"date": "2026-12", "url": "logs/archive/2026-12/Others/co.log"}, {"date": "2026-11", "url": "logs/archive/2026-11/Others/co.log"}, {"date": "2026-10", "url": "logs/archive/2026-10/Others/co.log"}, {"date": "2026-09", "url": "logs/archive/2026-09/Others/co.log"}, {"date": "2026-08", "url": "logs/archive/2026-08/Others/co.log"}]' title="View recent logs">logs</button>
             </div>
-            <span class="status-badge protected">
-                PROTECTED
+            <span class="status-badge degraded">
+                DEGRADED
             </span>
         </div>
     </div>
@@ -211,12 +211,61 @@
             <div style="color: #f0883e; font-weight: 600; margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.05em;">Actual</div>
             <div style="color: #8b949e; line-height: 1.5;">
                 
-                <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">278ms</span></div>
                 
-                
+                <div style="margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid #21262d; color: #f7dc6f; font-size: 0.75rem;">
+                    <strong>DEGRADED:</strong> 1 check failed.
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                </div>
                 
                 
                 <div style="margin-top: 0.5rem;">Cert: Jan 30 (44d) ✓</div>
@@ -225,8 +274,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/Others/co.log">
-        
-        <span class="protected" data-timestamp="2026-12-16T03:20:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="1187" data-failure="" title="2026-12-16T03:20:00+00:00 - PROTECTED | HTTP 200 | 1187ms"></span>
         
         <span class="protected" data-timestamp="2026-12-16T03:25:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="255" data-failure="" title="2026-12-16T03:25:00+00:00 - PROTECTED | HTTP 200 | 255ms"></span>
         
@@ -321,18 +368,10 @@
         <span class="protected" data-timestamp="2026-12-16T07:10:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="210" data-failure="" title="2026-12-16T07:10:00+00:00 - PROTECTED | HTTP 200 | 210ms"></span>
         
         <span class="protected" data-timestamp="2026-12-16T07:15:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="278" data-failure="" title="2026-12-16T07:15:00+00:00 - PROTECTED | HTTP 200 | 278ms"></span>
+        
+        <span class="degraded" data-timestamp="2026-12-16T07:20:00+00:00" data-status="DEGRADED" data-http-status="" data-latency="" data-failure="FailureType.CONNECTION_REFUSED" title="2026-12-16T07:20:00+00:00 - DEGRADED | connection_refused"></span>
     </div>
 
-    
-    <div style="margin-top: 0.75rem; padding: 0.5rem; background: #161b22; border: 1px solid #238636; border-radius: 4px; font-size: 0.75rem;">
-        <strong style="color: #3fb950;">Protected Site</strong>
-        
-        <span style="color: #58a6ff; margin-left: 0.5rem;">Cloudflare</span>
-        
-        <p style="margin: 0.25rem 0 0 0; color: #8b949e;">
-            Bot protection active.
-        </p>
-    </div>
     
 </div>
 <div class="card" id="Others.org">
@@ -375,7 +414,7 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">464ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">525ms</span></div>
                 
                 
                 
@@ -386,8 +425,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/Others/org.log">
-        
-        <span class="up" data-timestamp="2026-12-16T03:20:00+00:00" data-status="UP" data-http-status="200" data-latency="455" data-failure="" title="2026-12-16T03:20:00+00:00 - UP | HTTP 200 | 455ms"></span>
         
         <span class="up" data-timestamp="2026-12-16T03:25:00+00:00" data-status="UP" data-http-status="200" data-latency="516" data-failure="" title="2026-12-16T03:25:00+00:00 - UP | HTTP 200 | 516ms"></span>
         
@@ -482,6 +519,8 @@
         <span class="up" data-timestamp="2026-12-16T07:10:00+00:00" data-status="UP" data-http-status="200" data-latency="514" data-failure="" title="2026-12-16T07:10:00+00:00 - UP | HTTP 200 | 514ms"></span>
         
         <span class="up" data-timestamp="2026-12-16T07:15:00+00:00" data-status="UP" data-http-status="200" data-latency="464" data-failure="" title="2026-12-16T07:15:00+00:00 - UP | HTTP 200 | 464ms"></span>
+        
+        <span class="up" data-timestamp="2026-12-16T07:20:00+00:00" data-status="UP" data-http-status="200" data-latency="525" data-failure="" title="2026-12-16T07:20:00+00:00 - UP | HTTP 200 | 525ms"></span>
     </div>
 
     
@@ -526,7 +565,7 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">26ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">42ms</span></div>
                 
                 
                 
@@ -537,8 +576,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/Others/epubera.log">
-        
-        <span class="protected" data-timestamp="2026-12-16T03:20:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="147" data-failure="" title="2026-12-16T03:20:00+00:00 - PROTECTED | HTTP 200 | 147ms"></span>
         
         <span class="protected" data-timestamp="2026-12-16T03:25:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="135" data-failure="" title="2026-12-16T03:25:00+00:00 - PROTECTED | HTTP 200 | 135ms"></span>
         
@@ -633,6 +670,8 @@
         <span class="protected" data-timestamp="2026-12-16T07:10:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="43" data-failure="" title="2026-12-16T07:10:00+00:00 - PROTECTED | HTTP 200 | 43ms"></span>
         
         <span class="protected" data-timestamp="2026-12-16T07:15:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="26" data-failure="" title="2026-12-16T07:15:00+00:00 - PROTECTED | HTTP 200 | 26ms"></span>
+        
+        <span class="protected" data-timestamp="2026-12-16T07:20:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="42" data-failure="" title="2026-12-16T07:20:00+00:00 - PROTECTED | HTTP 200 | 42ms"></span>
     </div>
 
     
@@ -687,7 +726,7 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">137ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">530ms</span></div>
                 
                 
                 
@@ -698,8 +737,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/Others/epublibre.log">
-        
-        <span class="up" data-timestamp="2026-12-16T03:20:00+00:00" data-status="UP" data-http-status="200" data-latency="535" data-failure="" title="2026-12-16T03:20:00+00:00 - UP | HTTP 200 | 535ms"></span>
         
         <span class="up" data-timestamp="2026-12-16T03:25:00+00:00" data-status="UP" data-http-status="200" data-latency="545" data-failure="" title="2026-12-16T03:25:00+00:00 - UP | HTTP 200 | 545ms"></span>
         
@@ -794,6 +831,8 @@
         <span class="up" data-timestamp="2026-12-16T07:10:00+00:00" data-status="UP" data-http-status="200" data-latency="542" data-failure="" title="2026-12-16T07:10:00+00:00 - UP | HTTP 200 | 542ms"></span>
         
         <span class="up" data-timestamp="2026-12-16T07:15:00+00:00" data-status="UP" data-http-status="200" data-latency="137" data-failure="" title="2026-12-16T07:15:00+00:00 - UP | HTTP 200 | 137ms"></span>
+        
+        <span class="up" data-timestamp="2026-12-16T07:20:00+00:00" data-status="UP" data-http-status="200" data-latency="530" data-failure="" title="2026-12-16T07:20:00+00:00 - UP | HTTP 200 | 530ms"></span>
     </div>
 
     
@@ -874,7 +913,7 @@
                 
             </div>
             
-            <p>Generated at 2026-12-16T07:19:58.907542+00:00 | <a href="https://github.com/BrianZbr/flatmonitor" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">built with FlatMonitor</a></p>
+            <p>Generated at 2026-12-16T07:24:31.515104+00:00 | <a href="https://github.com/BrianZbr/flatmonitor" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">built with FlatMonitor</a></p>
         </div>
     </div>
     
