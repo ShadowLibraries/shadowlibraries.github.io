@@ -2497,3 +2497,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-17T19:11:55.607425+00:00,Others,Others.memory,UP,200,309,,
 2026-12-17T19:12:55.711126+00:00,Others,Others.memory,UP,200,331,,
 2026-12-17T19:13:55.562013+00:00,Others,Others.memory,UP,200,93,,
+2026-12-17T19:14:55.503645+00:00,Others,Others.memory,DOWN,,,connection_refused,
+2026-12-17T19:15:56.533139+00:00,Others,Others.memory,UP,200,373,,
+2026-12-17T19:16:56.503129+00:00,Others,Others.memory,UP,200,358,,
+2026-12-17T19:17:56.352737+00:00,Others,Others.memory,UP,200,94,,
+2026-12-17T19:18:56.653897+00:00,Others,Others.memory,UP,200,342,,
