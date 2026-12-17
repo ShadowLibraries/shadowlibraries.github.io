@@ -1513,3 +1513,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-17T02:37:15.440751+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,200,1592,,DDoS-Guard
 2026-12-17T02:38:15.587699+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,200,952,,DDoS-Guard
 2026-12-17T02:39:25.094849+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,200,9524,,DDoS-Guard
+2026-12-17T02:40:24.489511+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,,,,connection-blocked
+2026-12-17T02:41:27.333223+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,,,,connection-blocked
+2026-12-17T02:42:38.320587+00:00,AcademicPapers,AcademicPapers.ru,TIMEOUT,,,timeout,
+2026-12-17T02:43:20.551184+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,200,1211,,DDoS-Guard
+2026-12-17T02:44:21.259133+00:00,AcademicPapers,AcademicPapers.ru,PROTECTED,200,1103,,DDoS-Guard
