@@ -823,3 +823,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-19T14:57:40.059977+00:00,AcademicPapers,AcademicPapers.scinet,TIMEOUT,,,timeout,
 2026-12-19T14:58:21.087939+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,464,,DDoS-Guard
 2026-12-19T14:59:23.582400+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,2330,,DDoS-Guard
+2026-12-19T15:00:22.087637+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,191,,DDoS-Guard
+2026-12-19T15:01:23.089234+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,553,,DDoS-Guard
+2026-12-19T15:02:23.701996+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,530,,DDoS-Guard
+2026-12-19T15:03:31.879353+00:00,AcademicPapers,AcademicPapers.scinet,DOWN,,,connection_refused,
+2026-12-19T15:04:27.306129+00:00,AcademicPapers,AcademicPapers.scinet,PROTECTED,200,2852,,DDoS-Guard
