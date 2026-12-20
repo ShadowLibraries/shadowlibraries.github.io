@@ -2429,3 +2429,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-20T18:01:42.000252+00:00,Others,Others.epublibre,UP,200,675,,
 2026-12-20T18:02:42.826817+00:00,Others,Others.epublibre,UP,200,523,,
 2026-12-20T18:03:43.749988+00:00,Others,Others.epublibre,UP,200,527,,
+2026-12-20T18:04:44.954601+00:00,Others,Others.epublibre,UP,200,884,,
+2026-12-20T18:05:45.342946+00:00,Others,Others.epublibre,UP,200,247,,
+2026-12-20T18:06:46.769840+00:00,Others,Others.epublibre,UP,200,680,,
+2026-12-20T18:07:53.577487+00:00,Others,Others.epublibre,DEGRADED,200,6653,latency_high,
+2026-12-20T18:08:48.693734+00:00,Others,Others.epublibre,UP,200,696,,
