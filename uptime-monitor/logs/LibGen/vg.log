@@ -1413,3 +1413,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-20T00:51:59.917939+00:00,LibGen,LibGen.vg,UP,200,1299,,
 2026-12-20T00:52:59.699611+00:00,LibGen,LibGen.vg,UP,200,1329,,
 2026-12-20T00:54:00.111868+00:00,LibGen,LibGen.vg,UP,200,1992,,
+2026-12-20T00:55:00.862563+00:00,LibGen,LibGen.vg,UP,200,1248,,
+2026-12-20T00:56:01.333389+00:00,LibGen,LibGen.vg,UP,200,1293,,
+2026-12-20T00:57:03.641657+00:00,LibGen,LibGen.vg,DEGRADED,200,3170,latency_high,
+2026-12-20T00:58:06.212814+00:00,LibGen,LibGen.vg,DEGRADED,200,5192,latency_high,
+2026-12-20T00:59:03.111044+00:00,LibGen,LibGen.vg,UP,200,1324,,
