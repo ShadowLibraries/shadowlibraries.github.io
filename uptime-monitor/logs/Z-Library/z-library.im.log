@@ -1,0 +1,5 @@
+# version: 2
+# schema: timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,protection_type
+timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,protection_type
+2026-12-21T22:48:48.501316+00:00,Z-Library,Z-Library.z-library.im,DOWN,,,connection_refused,
+2026-12-21T22:49:48.448847+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,332,http_error,

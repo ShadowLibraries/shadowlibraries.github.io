@@ -1,0 +1,5 @@
+# version: 2
+# schema: timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,protection_type
+timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,protection_type
+2026-12-21T22:48:48.577202+00:00,Z-Library,Z-Library.z-library.sk,DOWN,517,1314,http_error,
+2026-12-21T22:49:48.426504+00:00,Z-Library,Z-Library.z-library.sk,DOWN,517,307,http_error,
