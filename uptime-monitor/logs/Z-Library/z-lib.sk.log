@@ -3,3 +3,8 @@
 timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,protection_type
 2026-12-21T22:48:48.508037+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,,,connection_refused,
 2026-12-21T22:49:48.423867+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,517,310,http_error,
+2026-12-21T22:50:49.287995+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,517,338,http_error,
+2026-12-21T22:51:50.017255+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,517,306,http_error,
+2026-12-21T22:52:50.810066+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,517,302,http_error,
+2026-12-21T22:53:51.542776+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,517,267,http_error,
+2026-12-21T22:54:52.357961+00:00,Z-Library,Z-Library.z-lib.sk,DOWN,517,303,http_error,

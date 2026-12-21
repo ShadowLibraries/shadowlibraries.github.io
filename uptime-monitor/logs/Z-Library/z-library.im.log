@@ -3,3 +3,8 @@
 timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,protection_type
 2026-12-21T22:48:48.501316+00:00,Z-Library,Z-Library.z-library.im,DOWN,,,connection_refused,
 2026-12-21T22:49:48.448847+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,332,http_error,
+2026-12-21T22:50:49.285759+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,336,http_error,
+2026-12-21T22:51:50.023848+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,311,http_error,
+2026-12-21T22:52:50.807814+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,299,http_error,
+2026-12-21T22:53:51.617428+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,339,http_error,
+2026-12-21T22:54:52.318021+00:00,Z-Library,Z-Library.z-library.im,DOWN,517,261,http_error,
