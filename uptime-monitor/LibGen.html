@@ -63,7 +63,7 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">555ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">943ms</span></div>
                 
                 
                 
@@ -74,8 +74,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/li.log">
-        
-        <span class="degraded" data-timestamp="2026-12-21T18:35:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="875" data-failure="" title="2026-12-21T18:35:00+00:00 - DEGRADED | HTTP 200 | 875ms"></span>
         
         <span class="up" data-timestamp="2026-12-21T18:40:00+00:00" data-status="UP" data-http-status="200" data-latency="1484" data-failure="" title="2026-12-21T18:40:00+00:00 - UP | HTTP 200 | 1484ms"></span>
         
@@ -170,6 +168,8 @@
         <span class="up" data-timestamp="2026-12-21T22:25:00+00:00" data-status="UP" data-http-status="200" data-latency="892" data-failure="" title="2026-12-21T22:25:00+00:00 - UP | HTTP 200 | 892ms"></span>
         
         <span class="up" data-timestamp="2026-12-21T22:30:00+00:00" data-status="UP" data-http-status="200" data-latency="555" data-failure="" title="2026-12-21T22:30:00+00:00 - UP | HTTP 200 | 555ms"></span>
+        
+        <span class="up" data-timestamp="2026-12-21T22:35:00+00:00" data-status="UP" data-http-status="200" data-latency="943" data-failure="" title="2026-12-21T22:35:00+00:00 - UP | HTTP 200 | 943ms"></span>
     </div>
 
     
@@ -185,8 +185,8 @@
             <div class="log-links">
                 <button class="log-link" data-domain-id="LibGen.vg" data-log-path="logs/LibGen/vg.log" data-domain-url="libgen.vg" data-archive-links='[{"date": "2026-12", "url": "logs/archive/2026-12/LibGen/vg.log"}, {"date": "2026-11", "url": "logs/archive/2026-11/LibGen/vg.log"}, {"date": "2026-10", "url": "logs/archive/2026-10/LibGen/vg.log"}, {"date": "2026-09", "url": "logs/archive/2026-09/LibGen/vg.log"}, {"date": "2026-08", "url": "logs/archive/2026-08/LibGen/vg.log"}]' title="View recent logs">logs</button>
             </div>
-            <span class="status-badge up">
-                UP
+            <span class="status-badge degraded">
+                DEGRADED
             </span>
         </div>
     </div>
@@ -211,12 +211,61 @@
             <div style="color: #f0883e; font-weight: 600; margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.05em;">Actual</div>
             <div style="color: #8b949e; line-height: 1.5;">
                 
-                <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">1835ms</span></div>
                 
-                
+                <div style="margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid #21262d; color: #f7dc6f; font-size: 0.75rem;">
+                    <strong>DEGRADED:</strong> 1 check failed.
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                </div>
                 
                 
                 <div style="margin-top: 0.5rem;">Cert: Feb 08 (48d) ✓</div>
@@ -225,8 +274,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/vg.log">
-        
-        <span class="up" data-timestamp="2026-12-21T18:35:00+00:00" data-status="UP" data-http-status="200" data-latency="1233" data-failure="" title="2026-12-21T18:35:00+00:00 - UP | HTTP 200 | 1233ms"></span>
         
         <span class="up" data-timestamp="2026-12-21T18:40:00+00:00" data-status="UP" data-http-status="200" data-latency="1257" data-failure="" title="2026-12-21T18:40:00+00:00 - UP | HTTP 200 | 1257ms"></span>
         
@@ -321,6 +368,8 @@
         <span class="degraded" data-timestamp="2026-12-21T22:25:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="719" data-failure="" title="2026-12-21T22:25:00+00:00 - DEGRADED | HTTP 200 | 719ms"></span>
         
         <span class="up" data-timestamp="2026-12-21T22:30:00+00:00" data-status="UP" data-http-status="200" data-latency="1835" data-failure="" title="2026-12-21T22:30:00+00:00 - UP | HTTP 200 | 1835ms"></span>
+        
+        <span class="degraded" data-timestamp="2026-12-21T22:35:00+00:00" data-status="DEGRADED" data-http-status="" data-latency="" data-failure="FailureType.CONNECTION_REFUSED" title="2026-12-21T22:35:00+00:00 - DEGRADED | connection_refused"></span>
     </div>
 
     
@@ -362,10 +411,6 @@
             <div style="color: #f0883e; font-weight: 600; margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.05em;">Actual</div>
             <div style="color: #8b949e; line-height: 1.5;">
                 
-                <div>Status: <span style="color: #c9d1d9;">200</span></div>
-                
-                
-                <div>Latency: <span style="color: #c9d1d9;">449ms</span></div>
                 
                 
                 
@@ -429,8 +474,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/la.log">
-        
-        <span class="degraded" data-timestamp="2026-12-21T18:35:00+00:00" data-status="DEGRADED" data-http-status="" data-latency="" data-failure="FailureType.CONNECTION_REFUSED" title="2026-12-21T18:35:00+00:00 - DEGRADED | connection_refused"></span>
         
         <span class="protected" data-timestamp="2026-12-21T18:40:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="629" data-failure="" title="2026-12-21T18:40:00+00:00 - PROTECTED | HTTP 200 | 629ms"></span>
         
@@ -525,6 +568,8 @@
         <span class="protected" data-timestamp="2026-12-21T22:25:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="323" data-failure="" title="2026-12-21T22:25:00+00:00 - PROTECTED | HTTP 200 | 323ms"></span>
         
         <span class="degraded" data-timestamp="2026-12-21T22:30:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="449" data-failure="" title="2026-12-21T22:30:00+00:00 - DEGRADED | HTTP 200 | 449ms"></span>
+        
+        <span class="degraded" data-timestamp="2026-12-21T22:35:00+00:00" data-status="DEGRADED" data-http-status="" data-latency="" data-failure="FailureType.CONNECTION_REFUSED" title="2026-12-21T22:35:00+00:00 - DEGRADED | connection_refused"></span>
     </div>
 
     
@@ -540,8 +585,8 @@
             <div class="log-links">
                 <button class="log-link" data-domain-id="LibGen.bz" data-log-path="logs/LibGen/bz.log" data-domain-url="libgen.bz" data-archive-links='[{"date": "2026-12", "url": "logs/archive/2026-12/LibGen/bz.log"}, {"date": "2026-11", "url": "logs/archive/2026-11/LibGen/bz.log"}, {"date": "2026-10", "url": "logs/archive/2026-10/LibGen/bz.log"}, {"date": "2026-09", "url": "logs/archive/2026-09/LibGen/bz.log"}, {"date": "2026-08", "url": "logs/archive/2026-08/LibGen/bz.log"}]' title="View recent logs">logs</button>
             </div>
-            <span class="status-badge degraded">
-                DEGRADED
+            <span class="status-badge up">
+                UP
             </span>
         </div>
     </div>
@@ -569,62 +614,9 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">553ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">762ms</span></div>
                 
                 
-                
-                <div style="margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid #21262d; color: #f7dc6f; font-size: 0.75rem;">
-                    <strong>DEGRADED:</strong> 1 check failed.
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                    
-                </div>
                 
                 
                 <div style="margin-top: 0.5rem;">Cert: Feb 08 (48d) ✓</div>
@@ -633,8 +625,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/bz.log">
-        
-        <span class="up" data-timestamp="2026-12-21T18:35:00+00:00" data-status="UP" data-http-status="200" data-latency="564" data-failure="" title="2026-12-21T18:35:00+00:00 - UP | HTTP 200 | 564ms"></span>
         
         <span class="up" data-timestamp="2026-12-21T18:40:00+00:00" data-status="UP" data-http-status="200" data-latency="598" data-failure="" title="2026-12-21T18:40:00+00:00 - UP | HTTP 200 | 598ms"></span>
         
@@ -729,6 +719,8 @@
         <span class="up" data-timestamp="2026-12-21T22:25:00+00:00" data-status="UP" data-http-status="200" data-latency="609" data-failure="" title="2026-12-21T22:25:00+00:00 - UP | HTTP 200 | 609ms"></span>
         
         <span class="degraded" data-timestamp="2026-12-21T22:30:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="553" data-failure="" title="2026-12-21T22:30:00+00:00 - DEGRADED | HTTP 200 | 553ms"></span>
+        
+        <span class="up" data-timestamp="2026-12-21T22:35:00+00:00" data-status="UP" data-http-status="200" data-latency="762" data-failure="" title="2026-12-21T22:35:00+00:00 - UP | HTTP 200 | 762ms"></span>
     </div>
 
     
@@ -773,7 +765,7 @@
                 <div>Status: <span style="color: #c9d1d9;">200</span></div>
                 
                 
-                <div>Latency: <span style="color: #c9d1d9;">1028ms</span></div>
+                <div>Latency: <span style="color: #c9d1d9;">5078ms</span></div>
                 
                 
                 
@@ -784,8 +776,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/gl.log">
-        
-        <span class="protected" data-timestamp="2026-12-21T18:35:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="1458" data-failure="" title="2026-12-21T18:35:00+00:00 - PROTECTED | HTTP 200 | 1458ms"></span>
         
         <span class="protected" data-timestamp="2026-12-21T18:40:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="758" data-failure="" title="2026-12-21T18:40:00+00:00 - PROTECTED | HTTP 200 | 758ms"></span>
         
@@ -880,6 +870,8 @@
         <span class="degraded" data-timestamp="2026-12-21T22:25:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="852" data-failure="" title="2026-12-21T22:25:00+00:00 - DEGRADED | HTTP 200 | 852ms"></span>
         
         <span class="protected" data-timestamp="2026-12-21T22:30:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="1028" data-failure="" title="2026-12-21T22:30:00+00:00 - PROTECTED | HTTP 200 | 1028ms"></span>
+        
+        <span class="protected" data-timestamp="2026-12-21T22:35:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="5078" data-failure="" title="2026-12-21T22:35:00+00:00 - PROTECTED | HTTP 200 | 5078ms"></span>
     </div>
 
     
@@ -970,7 +962,7 @@
                 
             </div>
             
-            <p>Generated at 2026-12-21T22:34:45.505620+00:00 | <a href="https://github.com/BrianZbr/flatmonitor" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">built with FlatMonitor</a></p>
+            <p>Generated at 2026-12-21T22:39:49.366752+00:00 | <a href="https://github.com/BrianZbr/flatmonitor" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">built with FlatMonitor</a></p>
         </div>
     </div>
     
