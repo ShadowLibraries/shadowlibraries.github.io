@@ -1999,3 +1999,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-22T04:32:27.599385+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,331,,DDoS-Guard
 2026-12-22T04:33:48.113624+00:00,AcademicPapers,AcademicPapers.st,TIMEOUT,,,timeout,
 2026-12-22T04:34:48.900632+00:00,AcademicPapers,AcademicPapers.st,TIMEOUT,,,timeout,
+2026-12-22T04:35:49.751923+00:00,AcademicPapers,AcademicPapers.st,TIMEOUT,,,timeout,
+2026-12-22T04:36:38.970072+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,8419,,DDoS-Guard
+2026-12-22T04:37:31.623845+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,253,,DDoS-Guard
+2026-12-22T04:38:32.575162+00:00,AcademicPapers,AcademicPapers.st,PROTECTED,403,355,,DDoS-Guard
