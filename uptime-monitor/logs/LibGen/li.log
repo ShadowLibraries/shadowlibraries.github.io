@@ -972,3 +972,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-23T10:37:56.875233+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-23T10:38:44.960000+00:00,LibGen,LibGen.li,DEGRADED,200,7760,latency_high,
 2026-12-23T10:39:38.304893+00:00,LibGen,LibGen.li,DOWN,503,501,http_error,
+2026-12-23T10:40:40.883335+00:00,LibGen,LibGen.li,UP,200,662,,
+2026-12-23T10:41:40.137523+00:00,LibGen,LibGen.li,UP,200,613,,
+2026-12-23T10:42:41.399719+00:00,LibGen,LibGen.li,UP,200,585,,
+2026-12-23T10:43:41.357418+00:00,LibGen,LibGen.li,UP,200,1067,,
