@@ -947,3 +947,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-24T10:12:32.830190+00:00,LibGen,LibGen.vg,UP,200,1980,,
 2026-12-24T10:13:32.612158+00:00,LibGen,LibGen.vg,UP,200,1319,,
 2026-12-24T10:14:33.213088+00:00,LibGen,LibGen.vg,UP,200,1929,,
+2026-12-24T10:15:33.548113+00:00,LibGen,LibGen.vg,UP,200,1290,,
+2026-12-24T10:16:37.356660+00:00,LibGen,LibGen.vg,DEGRADED,200,4337,latency_high,
+2026-12-24T10:17:35.041743+00:00,LibGen,LibGen.vg,UP,200,1422,,
+2026-12-24T10:18:37.854705+00:00,LibGen,LibGen.vg,UP,200,1314,,
