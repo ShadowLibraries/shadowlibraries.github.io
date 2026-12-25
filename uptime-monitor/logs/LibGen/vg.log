@@ -889,3 +889,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-25T16:32:46.858800+00:00,LibGen,LibGen.vg,DEGRADED,200,4252,latency_high,
 2026-12-25T16:33:44.527479+00:00,LibGen,LibGen.vg,UP,200,739,,
 2026-12-25T16:34:45.185099+00:00,LibGen,LibGen.vg,UP,200,740,,
+2026-12-25T16:35:49.234859+00:00,LibGen,LibGen.vg,DEGRADED,200,3206,latency_high,
+2026-12-25T16:36:48.549495+00:00,LibGen,LibGen.vg,UP,200,1357,,
+2026-12-25T16:37:48.656078+00:00,LibGen,LibGen.vg,UP,200,2097,,
+2026-12-25T16:38:48.965475+00:00,LibGen,LibGen.vg,UP,200,1361,,
