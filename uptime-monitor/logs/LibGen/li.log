@@ -1713,3 +1713,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T06:27:03.633951+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
 2026-12-26T06:27:43.326900+00:00,LibGen,LibGen.li,DEGRADED,200,3103,latency_high,
 2026-12-26T06:29:01.267830+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:30:25.829604+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
+2026-12-26T06:31:03.811694+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:32:04.339768+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:33:06.775114+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:34:08.640030+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
