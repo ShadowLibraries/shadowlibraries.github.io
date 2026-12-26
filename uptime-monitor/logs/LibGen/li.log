@@ -1718,3 +1718,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T06:32:04.339768+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T06:33:06.775114+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T06:34:08.640030+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:35:06.163729+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:35:49.318475+00:00,LibGen,LibGen.li,DOWN,503,2698,http_error,
+2026-12-26T06:37:07.493813+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T06:37:50.950896+00:00,LibGen,LibGen.li,DOWN,503,2681,http_error,
+2026-12-26T06:39:11.478008+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
