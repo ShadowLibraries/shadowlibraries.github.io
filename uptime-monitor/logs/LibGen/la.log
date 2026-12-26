@@ -1733,3 +1733,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T06:47:15.833710+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
 2026-12-26T06:48:14.241610+00:00,LibGen,LibGen.la,PROTECTED,200,14206,,Cloudflare
 2026-12-26T06:49:17.475014+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T06:50:17.803773+00:00,LibGen,LibGen.la,DOWN,522,19619,http_error,
+2026-12-26T06:51:01.951184+00:00,LibGen,LibGen.la,PROTECTED,503,2961,,Cloudflare
+2026-12-26T06:52:19.899767+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T06:53:20.633069+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T06:54:21.533032+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
