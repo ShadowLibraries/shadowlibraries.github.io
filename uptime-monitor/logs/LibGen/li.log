@@ -1980,3 +1980,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T10:57:23.839374+00:00,LibGen,LibGen.li,DOWN,503,3849,http_error,
 2026-12-26T10:58:23.767386+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
 2026-12-26T10:59:41.983361+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T11:00:45.318344+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T11:01:43.801021+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T11:02:51.166359+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
+2026-12-26T11:03:49.976758+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
