@@ -1945,3 +1945,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T10:22:10.117696+00:00,LibGen,LibGen.la,DOWN,522,19594,http_error,
 2026-12-26T10:23:11.552152+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
 2026-12-26T10:24:17.805244+00:00,LibGen,LibGen.la,DOWN,,,connection_refused,
+2026-12-26T10:25:13.275665+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T10:26:14.112113+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T10:27:14.946203+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T10:28:15.777434+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T10:29:18.675691+00:00,LibGen,LibGen.la,DOWN,,,connection_refused,
