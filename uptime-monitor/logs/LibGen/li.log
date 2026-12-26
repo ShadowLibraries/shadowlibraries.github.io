@@ -1975,3 +1975,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T10:52:36.435877+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T10:53:38.780972+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T10:54:37.807485+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T10:55:40.223706+00:00,LibGen,LibGen.li,DEGRADED,200,4885,latency_high,
+2026-12-26T10:56:47.143092+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T10:57:23.839374+00:00,LibGen,LibGen.li,DOWN,503,3849,http_error,
+2026-12-26T10:58:23.767386+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
+2026-12-26T10:59:41.983361+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
