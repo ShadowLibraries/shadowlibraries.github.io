@@ -1901,3 +1901,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T09:37:17.030451+00:00,LibGen,LibGen.li,UP,200,2223,,
 2026-12-26T09:38:34.850754+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
 2026-12-26T09:39:37.344890+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T09:40:36.675961+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T09:41:36.922186+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T09:42:54.472392+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
+2026-12-26T09:43:39.758810+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T09:44:43.035497+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
