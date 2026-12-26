@@ -1689,3 +1689,7 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T06:02:43.878099+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
 2026-12-26T06:03:36.913780+00:00,LibGen,LibGen.la,PROTECTED,200,11915,,Cloudflare
 2026-12-26T06:04:27.815462+00:00,LibGen,LibGen.la,PROTECTED,503,2426,,Cloudflare
+2026-12-26T06:05:48.844410+00:00,LibGen,LibGen.la,DOWN,,,connection_refused,
+2026-12-26T06:06:27.605344+00:00,LibGen,LibGen.la,PROTECTED,200,438,,Cloudflare
+2026-12-26T06:07:48.115999+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
+2026-12-26T06:08:49.015975+00:00,LibGen,LibGen.la,TIMEOUT,,,timeout,
