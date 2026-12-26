@@ -2064,3 +2064,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T12:22:34.777843+00:00,Others,Others.co,PROTECTED,200,3583,,Cloudflare
 2026-12-26T12:23:34.965162+00:00,Others,Others.co,PROTECTED,200,2967,,Cloudflare
 2026-12-26T12:24:36.448991+00:00,Others,Others.co,PROTECTED,200,3585,,Cloudflare
+2026-12-26T12:25:53.780966+00:00,Others,Others.co,TIMEOUT,,,timeout,
+2026-12-26T12:26:54.642678+00:00,Others,Others.co,TIMEOUT,,,timeout,
+2026-12-26T12:27:55.395653+00:00,Others,Others.co,TIMEOUT,,,timeout,
+2026-12-26T12:28:36.684946+00:00,Others,Others.co,PROTECTED,200,353,,Cloudflare
+2026-12-26T12:29:38.214817+00:00,Others,Others.co,PROTECTED,200,1007,,Cloudflare
