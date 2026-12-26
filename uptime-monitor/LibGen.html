@@ -105,8 +105,8 @@
                     
                     
                     
-                    
                     <br><span>Latest: 2026-12-25T23:40:00+00:00 | DOWN | FailureType.TIMEOUT</span>
+                    
                     
                     
                     
@@ -126,8 +126,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/li.log">
-        
-        <span class="degraded" data-timestamp="2026-12-25T20:35:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="572" data-failure="" title="2026-12-25T20:35:00+00:00 - DEGRADED | HTTP 200 | 572ms"></span>
         
         <span class="up" data-timestamp="2026-12-25T20:40:00+00:00" data-status="UP" data-http-status="200" data-latency="956" data-failure="" title="2026-12-25T20:40:00+00:00 - UP | HTTP 200 | 956ms"></span>
         
@@ -222,6 +220,8 @@
         <span class="degraded" data-timestamp="2026-12-26T00:25:00+00:00" data-status="DEGRADED" data-http-status="200" data-latency="649" data-failure="" title="2026-12-26T00:25:00+00:00 - DEGRADED | HTTP 200 | 649ms"></span>
         
         <span class="down" data-timestamp="2026-12-26T00:30:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:30:00+00:00 - DOWN | timeout"></span>
+        
+        <span class="down" data-timestamp="2026-12-26T00:35:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.CONNECTION_REFUSED" title="2026-12-26T00:35:00+00:00 - DOWN | connection_refused"></span>
     </div>
 
     
@@ -309,8 +309,8 @@
                     
                     
                     
-                    
                     <br><span>Latest: 2026-12-25T23:45:00+00:00 | DOWN | FailureType.TIMEOUT</span>
+                    
                     
                     
                     
@@ -329,8 +329,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/vg.log">
-        
-        <span class="up" data-timestamp="2026-12-25T20:35:00+00:00" data-status="UP" data-http-status="200" data-latency="1288" data-failure="" title="2026-12-25T20:35:00+00:00 - UP | HTTP 200 | 1288ms"></span>
         
         <span class="up" data-timestamp="2026-12-25T20:40:00+00:00" data-status="UP" data-http-status="200" data-latency="1309" data-failure="" title="2026-12-25T20:40:00+00:00 - UP | HTTP 200 | 1309ms"></span>
         
@@ -425,6 +423,8 @@
         <span class="up" data-timestamp="2026-12-26T00:25:00+00:00" data-status="UP" data-http-status="200" data-latency="1291" data-failure="" title="2026-12-26T00:25:00+00:00 - UP | HTTP 200 | 1291ms"></span>
         
         <span class="down" data-timestamp="2026-12-26T00:30:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:30:00+00:00 - DOWN | timeout"></span>
+        
+        <span class="down" data-timestamp="2026-12-26T00:35:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:35:00+00:00 - DOWN | timeout"></span>
     </div>
 
     
@@ -466,13 +466,16 @@
             <div style="color: #f0883e; font-weight: 600; margin-bottom: 0.5rem; text-transform: uppercase; font-size: 0.7rem; letter-spacing: 0.05em;">Actual</div>
             <div style="color: #8b949e; line-height: 1.5;">
                 
+                <div>Status: <span style="color: #c9d1d9;">200</span></div>
+                
+                
+                <div>Latency: <span style="color: #c9d1d9;">5613ms</span></div>
                 
                 
                 
                 
                 <div style="margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid #21262d; color: #da3633; font-size: 0.75rem;">
                     <strong>DOWN:</strong> 2+ checks failed.
-                    
                     
                     
                     
@@ -524,6 +527,7 @@
                     
                     
                     
+                    
                 </div>
                 
                 <div style="margin-top: 0.5rem;">Cert: Feb 25 (61d) ✓</div>
@@ -532,8 +536,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/la.log">
-        
-        <span class="protected" data-timestamp="2026-12-25T20:35:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="394" data-failure="" title="2026-12-25T20:35:00+00:00 - PROTECTED | HTTP 200 | 394ms"></span>
         
         <span class="protected" data-timestamp="2026-12-25T20:40:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="261" data-failure="" title="2026-12-25T20:40:00+00:00 - PROTECTED | HTTP 200 | 261ms"></span>
         
@@ -628,6 +630,8 @@
         <span class="protected" data-timestamp="2026-12-26T00:25:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="462" data-failure="" title="2026-12-26T00:25:00+00:00 - PROTECTED | HTTP 200 | 462ms"></span>
         
         <span class="down" data-timestamp="2026-12-26T00:30:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:30:00+00:00 - DOWN | timeout"></span>
+        
+        <span class="down" data-timestamp="2026-12-26T00:35:00+00:00" data-status="DOWN" data-http-status="200" data-latency="5613" data-failure="" title="2026-12-26T00:35:00+00:00 - DOWN | HTTP 200 | 5613ms"></span>
     </div>
 
     
@@ -715,8 +719,8 @@
                     
                     
                     
-                    
                     <br><span>Latest: 2026-12-25T23:45:00+00:00 | DOWN | FailureType.TIMEOUT</span>
+                    
                     
                     
                     
@@ -735,8 +739,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/bz.log">
-        
-        <span class="up" data-timestamp="2026-12-25T20:35:00+00:00" data-status="UP" data-http-status="200" data-latency="276" data-failure="" title="2026-12-25T20:35:00+00:00 - UP | HTTP 200 | 276ms"></span>
         
         <span class="up" data-timestamp="2026-12-25T20:40:00+00:00" data-status="UP" data-http-status="200" data-latency="660" data-failure="" title="2026-12-25T20:40:00+00:00 - UP | HTTP 200 | 660ms"></span>
         
@@ -831,6 +833,8 @@
         <span class="up" data-timestamp="2026-12-26T00:25:00+00:00" data-status="UP" data-http-status="200" data-latency="609" data-failure="" title="2026-12-26T00:25:00+00:00 - UP | HTTP 200 | 609ms"></span>
         
         <span class="down" data-timestamp="2026-12-26T00:30:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:30:00+00:00 - DOWN | timeout"></span>
+        
+        <span class="down" data-timestamp="2026-12-26T00:35:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:35:00+00:00 - DOWN | timeout"></span>
     </div>
 
     
@@ -918,8 +922,8 @@
                     
                     
                     
-                    
                     <br><span>Latest: 2026-12-25T23:45:00+00:00 | DOWN | FailureType.TIMEOUT</span>
+                    
                     
                     
                     
@@ -938,8 +942,6 @@
     </div>
 
     <div class="timeline" data-log-path="logs/LibGen/gl.log">
-        
-        <span class="protected" data-timestamp="2026-12-25T20:35:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="1183" data-failure="" title="2026-12-25T20:35:00+00:00 - PROTECTED | HTTP 200 | 1183ms"></span>
         
         <span class="protected" data-timestamp="2026-12-25T20:40:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="2093" data-failure="" title="2026-12-25T20:40:00+00:00 - PROTECTED | HTTP 200 | 2093ms"></span>
         
@@ -1034,6 +1036,8 @@
         <span class="protected" data-timestamp="2026-12-26T00:25:00+00:00" data-status="PROTECTED" data-http-status="200" data-latency="995" data-failure="" title="2026-12-26T00:25:00+00:00 - PROTECTED | HTTP 200 | 995ms"></span>
         
         <span class="down" data-timestamp="2026-12-26T00:30:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:30:00+00:00 - DOWN | timeout"></span>
+        
+        <span class="down" data-timestamp="2026-12-26T00:35:00+00:00" data-status="DOWN" data-http-status="" data-latency="" data-failure="FailureType.TIMEOUT" title="2026-12-26T00:35:00+00:00 - DOWN | timeout"></span>
     </div>
 
     
@@ -1114,7 +1118,7 @@
                 
             </div>
             
-            <p>Generated at 2026-12-26T00:34:41.613956+00:00 | <a href="https://github.com/BrianZbr/flatmonitor" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">built with FlatMonitor</a></p>
+            <p>Generated at 2026-12-26T00:39:45.496843+00:00 | <a href="https://github.com/BrianZbr/flatmonitor" target="_blank" rel="noopener noreferrer" style="color: inherit; text-decoration: none;">built with FlatMonitor</a></p>
         </div>
     </div>
     
