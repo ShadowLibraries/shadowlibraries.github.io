@@ -1990,3 +1990,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T11:07:48.282789+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
 2026-12-26T11:08:52.122221+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
 2026-12-26T11:09:31.997130+00:00,LibGen,LibGen.bz,DOWN,503,2347,http_error,
+2026-12-26T11:10:55.885194+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
+2026-12-26T11:11:31.857796+00:00,LibGen,LibGen.bz,DOWN,503,464,http_error,
+2026-12-26T11:12:54.742936+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
+2026-12-26T11:13:53.662284+00:00,LibGen,LibGen.bz,TIMEOUT,,,timeout,
+2026-12-26T11:14:35.360402+00:00,LibGen,LibGen.bz,DOWN,503,1393,http_error,
