@@ -1763,3 +1763,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T07:17:43.032640+00:00,LibGen,LibGen.li,DOWN,,,connection_refused,
 2026-12-26T07:18:41.466332+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T07:19:23.562268+00:00,LibGen,LibGen.li,DOWN,503,1655,http_error,
+2026-12-26T07:20:44.360228+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T07:21:25.461555+00:00,LibGen,LibGen.li,DOWN,503,1920,http_error,
+2026-12-26T07:22:45.637490+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T07:23:34.960793+00:00,LibGen,LibGen.li,DEGRADED,200,9727,latency_high,
+2026-12-26T07:24:26.574551+00:00,LibGen,LibGen.li,UP,200,543,,
