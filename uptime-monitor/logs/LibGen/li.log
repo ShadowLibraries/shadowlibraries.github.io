@@ -1970,3 +1970,8 @@ timestamp,site_id,domain_id,domain_status,http_status,latency_ms,failure_type,pr
 2026-12-26T10:47:35.811703+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T10:48:32.577547+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
 2026-12-26T10:49:37.533239+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T10:50:20.627509+00:00,LibGen,LibGen.li,DEGRADED,200,3380,latency_high,
+2026-12-26T10:51:40.117744+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T10:52:36.435877+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T10:53:38.780972+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
+2026-12-26T10:54:37.807485+00:00,LibGen,LibGen.li,TIMEOUT,,,timeout,
